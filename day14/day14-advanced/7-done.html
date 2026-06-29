@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>할 일 보드 — 완료</title>
+  </head>
+  <body>
+    <h1>할 일 보드</h1>
+
+    <button id="doneBtn">완료</button>
+
+    <p>완료 수: <span id="doneCount">0</span></p>
+    <p id="praise"></p>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      const doneBtn = document.getElementById("doneBtn");
+      const doneCount = document.getElementById("doneCount");
+      const praise = document.getElementById("praise");
+
+      doneBtn.addEventListener("click", () => {
+        doneCount.textContent = parseInt(doneCount.textContent) + 1;
+
+        if (doneCount.textContent >= 3) {
+          praise.textContent = "오늘 잘했어요!";
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>포켓몬 한 마리 불러오기</h1>
+    <div>
+      <button id="callPokemon">피카츄 불러오기</button>
+      <div id="grid"></div>
+    </div>
+
+    <script>
+      // const API = "http://localhost:3001/characters";
+      const grid = document.querySelector("#grid");
+
+      function loadCharacters() {
+        // 빈칸 ①: 내 백엔드에서 캐릭터 목록을 받아오기 (조회 = 기본 요청)
+        fetch("https://pokeapi.co/api/v2/pokemon/pikachu")
+          .then((res) => res.json()) // 빈칸 ②: 받은 응답을 자바스크립트가 쓸 수 있게 바꾸기
+          .then((data) => render(data))
+          .catch((err) => console.error(err));
+      }
+
+      function render(data) {
+        console.log(data);
+        let html = `
+      <div class="card">
+        <h3>${data.name}</h3>
+        <img src="${data.sprites.front_default}" alt="${data.name}">
+        <p>키: ${data.height} / 무게: ${data.weight}</p>
+      </div>`;
+        grid.innerHTML = html;
+      }
+
+      const callPokemonBtn = document.querySelector("#callPokemon");
+      callPokemonBtn.addEventListener("click", () => {
+        loadCharacters();
+      });
+    </script>
+  </body>
+</html>

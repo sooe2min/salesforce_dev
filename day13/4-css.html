@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <!-- head: 화면에 안 보이는 정보 -->
+  <head>
+    <!-- meta: 사이트에 대한 정보들 -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭 제목 -->
+    <title>초록컴퍼니 소개</title>
+    <style>
+      body {
+        font-family: sans-serif; /* 글꼴을 깔끔한 고딕 계열로 */
+        background-color: #f4f9f4; /* 배경색을 아주 연한 초록으로 */
+      }
+      h1 {
+        color: #2e7d32; /* 회사 이름 글자색을 진한 초록으로 */
+      }
+      h2 {
+        color: #2e7d32; /* 회사 이름 글자색을 진한 초록으로 */
+      }
+      .box {
+        padding: 16px; /* 상자 안쪽 여백 (테두리와 내용 사이) */
+        margin: 12px; /* 상자 바깥쪽 여백 (옆 상자와의 거리) */
+      }
+      #contact {
+        background-color: #eaf4ea; /* 문의 구역만 배경을 살짝 다른 초록으로 */
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>초록컴퍼니</h1>
+      <nav>
+        <a href="#intro">소개</a>
+        <a href="#service">품목</a>
+        <a href="#contact">문의</a>
+      </nav>
+    </header>
+
+    <section id="intro" class="box">
+      <h2>회사 소개</h2>
+      <p>초록컴퍼니는 친환경 생활용품을 만드는 회사입니다.</p>
+      <img src="logo.png" alt="초록컴퍼니 로고" width="200" />
+    </section>
+
+    <section id="service" class="box">
+      <h2>주요 품목</h2>
+      <ul>
+        <li>친환경 포장재</li>
+        <li>리필 생활용품</li>
+        <li>정기 배송 서비스</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="box">
+      <h2>문의하기</h2>
+      <form>
+        <label>이름 <input type="text" /></label>
+        <label>이메일 <input type="email" /></label>
+        <label
+          >문의 유형
+          <select>
+            <option>제품 문의</option>
+            <option>제휴 문의</option>
+            <option>기타</option>
+          </select>
+        </label>
+        <label>연락처 <input type="tel" /></label>
+        <button type="submit">보내기</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>초록컴퍼니 · 친환경 생활용품</p>
+      <p><a href="#">홈페이지 바로가기</a></p>
+    </footer>
+  </body>
+</html>

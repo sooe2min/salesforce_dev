@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+  </head>
+  <body>
+    <script>
+      let total = 5;
+      let done = 5;
+
+      function progress(total, done) {
+        let percent = (done / total) * 100;
+        console.log(
+          `오늘 할 일 ${total}개 중 ${done}개 완료(진행률 ${percent}%)`,
+        );
+
+        if ((total = done)) {
+          console.log("오늘 다 했어요!");
+        }
+      }
+
+      progress(total, done);
+    </script>
+  </body>
+</html>

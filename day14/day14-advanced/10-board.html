@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>나의 할 일 보드</title>
+    <style>
+      body {
+        font-family: sans-serif;
+      }
+      #todoList {
+        list-style: none;
+        padding: 0;
+        margin-top: 12px;
+      }
+      #todoList li {
+        padding: 6px;
+        border-bottom: 1px solid #eeeeee;
+      }
+      .done {
+        text-decoration: line-through;
+        color: #999999;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>나의 할 일 보드</h1>
+
+    <input type="text" id="todoInput" placeholder="할 일을 적어 주세요" />
+    <button id="addBtn">추가</button>
+    <button id="clearBtn">전체 비우기</button>
+
+    <p>완료율: <span id="progress">0</span>%</p>
+
+    <ul id="todoList"></ul>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      let total = 0;
+      let done = 0;
+      const todoInput = document.getElementById("todoInput");
+      const addBtn = document.getElementById("addBtn");
+      const clearBtn = document.getElementById("clearBtn");
+      const progress = document.getElementById("progress");
+      const todoList = document.getElementById("todoList");
+
+      addBtn.addEventListener("click", () => {
+        const template = `<li><input type="checkbox"/>${todoInput.value}</li>`;
+        todoList.innerHTML += template;
+        total++;
+        console.log(`전체 ${total}개, 완료 ${done}개`);
+
+        const inputs = todoList.querySelectorAll("input[type=checkbox]");
+        inputs.forEach((input) => {
+          input.addEventListener("change", (event) => {
+            if (event.target.checked) {
+              done++;
+              input.parentElement.classList.add("done");
+            } else {
+              done--;
+              input.parentElement.classList.remove("done");
+            }
+            progress.textContent = Math.round((done / total) * 100);
+          });
+        });
+
+        todoInput.value = "";
+      });
+
+      clearBtn.addEventListener("click", () => {
+        total = 0;
+        done = 0;
+        progress.textContent = "0";
+        todoList.innerHTML = "";
+      });
+    </script>
+  </body>
+</html>

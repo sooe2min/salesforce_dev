@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>할 일 보드 — 중요 강조</title>
+    <style>
+      .list-box {
+        padding: 12px;
+        border: 1px solid #cccccc;
+        white-space: pre-line;
+        font-weight: bold;
+        color: #d32f2f;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>할 일 보드</h1>
+
+    <input
+      type="text"
+      id="todoInput"
+      placeholder="중요한 할 일을 적어 주세요"
+    />
+    <button id="importantBtn">중요 추가</button>
+
+    <div class="list-box" id="listBox"></div>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      const todoInput = document.getElementById("todoInput");
+      const importantBtn = document.getElementById("importantBtn");
+      const listBox = document.getElementById("listBox");
+
+      importantBtn.addEventListener("click", () => {
+        listBox.textContent += `${todoInput.value}\n`;
+        todoInput.value = "";
+      });
+    </script>
+  </body>
+</html>

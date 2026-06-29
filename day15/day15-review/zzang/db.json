@@ -1,0 +1,84 @@
+{
+  "friends": [
+    {
+      "id": "1",
+      "name": "짱구",
+      "age": "5세",
+      "group": "가족",
+      "personality": "장난기 많고 엉뚱함",
+      "description": "초코비를 좋아하는 떡잎유치원 해바라기반 개구쟁이",
+      "image": "https://upload.wikimedia.org/wikipedia/ko/4/4a/%EC%8B%A0%EC%A7%B1%EA%B5%AC.png",
+      "favorite": true
+    },
+    {
+      "id": "2",
+      "name": "신형만",
+      "age": "35세",
+      "group": "가족",
+      "personality": "성실하지만 피곤함",
+      "description": "쌍둥이별 상사에 다니는 짱구네 아빠",
+      "image": "https://i.namu.wiki/i/usOYyKQ8HldPpFsPW2bL33ac09STFiHoEbPe8vv5uEk3wPqU85QbcHHm0YEHeyX2FqZ91FgnQz5pYosRhfNCKA.webp",
+      "favorite": false
+    },
+    {
+      "id": "3",
+      "name": "봉미선",
+      "age": "29세",
+      "group": "가족",
+      "personality": "활달하고 알뜰함",
+      "description": "집안일과 짱구 육",
+      "image": "https://i.namu.wiki/i/qgDxgrY_2WwPW6k-cF-8lFFYIJeixq3luzgsni6l8Sjc5hOihdc4frsvthCwTvFk8Y4BoL1rmqujFus9E-T9kg.webp",
+      "favorite": false
+    },
+    {
+      "id": "4",
+      "name": "짱아",
+      "age": "1세",
+      "group": "가족",
+      "personality": "순하고 호기심 많음",
+      "description": "아직 말을 못 하는 짱구의 여동생",
+      "image": "https://i.namu.wiki/i/o81kFfad6uoV0sN0iGSqA3hEKyIniZUhP7VBq2dI3WeyOFalhAEa_lQ_SY0GEbC_oJ4qzLlKokalWFk6cx86vg.webp",
+      "favorite": true
+    },
+    {
+      "id": "5",
+      "name": "철수",
+      "age": "5세",
+      "group": "친구",
+      "personality": "똑똑하고 깔끔함",
+      "description": "안경을 쓴 해바라기반 모범생",
+      "image": "https://i.namu.wiki/i/5Veq9acZq3uqIUMsQbKyf4wjHiuk500_e7LUTtdWvG_2m7Wax-Anb5bFATOMsQReegqabE05_P6Swl9h9vUl3g.webp",
+      "favorite": false
+    },
+    {
+      "id": "6",
+      "name": "훈이",
+      "age": "5세",
+      "group": "친구",
+      "personality": "엉뚱하고 코를 자주 만짐",
+      "description": "공상을 좋아하는 해바라기반 친구",
+      "image": "https://i.namu.wiki/i/zfd-NOPP39XJ49BUBLXu8d3SAPsYnpvqYviuQHzSe8FqI6DhYAaHp5Nx30dWi_Q5XGUcbczMfuSp1lOMAN3NvA.webp",
+      "favorite": false
+    },
+    {
+      "id": "7",
+      "name": "맹구",
+      "age": "5세",
+      "group": "친구",
+      "personality": "느긋하고 돌을 좋아함",
+      "description": "사투리를 쓰는 해바라기반 친구",
+      "image": "https://i.namu.wiki/i/hWLEwQhnjvdoRZQhrgHMKAZjiSVPO5D86_nBD6OCVLHamm0dM7Ssv2KTfYgjJj-V_X3hMsgV-LeIgI7lmbqzhA.webp",
+      "favorite": true
+    },
+    {
+      "id": "8",
+      "name": "흰둥이",
+      "age": "1세",
+      "group": "가족",
+      "personality": "충직하고 영리함!",
+      "description": "짱구가 데려와 키우는 하얀 강아지!",
+      "image": "https://i.namu.wiki/i/LODIWLJWeuBlogBkFQSu13l2s2HQ1dtMf0eN83PgIWw6koET_a4AozK3Gl3Vd8WzC5mRT-xmmsh9w5FMsM33SQ.webp",
+      "favorite": true
+    }
+  ]
+}

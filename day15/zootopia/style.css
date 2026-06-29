@@ -1,0 +1,171 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.card {
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+#addForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+#addForm input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+#addForm button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90d9;
+  color: white;
+  cursor: pointer;
+}
+.card button {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+.card button:hover {
+  background-color: #c0392b;
+}
+.message {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 20px;
+  color: #888;
+  font-size: 18px;
+}
+#detail {
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+#detail img {
+  width: 200px;
+  max-width: 220px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+}
+#detail p {
+  margin: 6px 0;
+  color: #555;
+}
+a {
+  display: inline-block;
+  margin: 16px;
+}
+#detail label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #555;
+  text-align: left;
+}
+#detail input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+#saveBtn {
+  margin-top: 12px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2d6cdf;
+  color: white;
+  cursor: pointer;
+}
+#saveBtn:hover {
+  background-color: #1f54b3;
+}
+.filter-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.filter-box select,
+.filter-box input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.filter-box button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+}
+.filter-box button:hover {
+  background-color: #2980b9;
+}
+.card button.fav {
+  background-color: transparent;
+  color: #f1c40f;
+  font-size: 22px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+.card button.fav:hover {
+  background-color: transparent;
+  color: #f39c12;
+}
+
+.toolbar button {
+  margin-right: 6px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+}
+.toolbar button:hover {
+  background-color: #2980b9;
+}
+#stats {
+  background-color: #eef4ff;
+  text-align: center;
+  font-weight: bold;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+}

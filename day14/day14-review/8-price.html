@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>음료 가격 보기</title>
+  </head>
+  <body>
+    <button id="americano">아메리카노</button>
+    <button id="latte">라떼</button>
+    <p id="price"></p>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      const priceView = document.querySelector("#price");
+      document.querySelector("#americano").addEventListener("click", () => {
+        priceView.textContent = "아메리카노 4000원";
+      });
+      document.querySelector("#latte").addEventListener("click", () => {
+        priceView.textContent = "라떼 4500원";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>할 일 보드 — 비우기</title>
+    <style>
+      .list-box {
+        padding: 12px;
+        border: 1px solid #cccccc;
+        white-space: pre-line;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>할 일 보드</h1>
+
+    <input type="text" id="todoInput" placeholder="할 일을 적어 주세요" />
+    <button id="addBtn">추가</button>
+    <button id="clearBtn">전체 비우기</button>
+
+    <p>할 일 개수: <span id="count">0</span></p>
+
+    <div class="list-box" id="listBox"></div>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      const todoInput = document.getElementById("todoInput");
+      const addBtn = document.getElementById("addBtn");
+      const clearBtn = document.getElementById("clearBtn");
+      const count = document.getElementById("count");
+      const listBox = document.getElementById("listBox");
+
+      addBtn.addEventListener("click", () => {
+        count.textContent = parseInt(count.textContent) + 1;
+        listBox.textContent += `${todoInput.value}\n`;
+        todoInput.value = "";
+      });
+
+      clearBtn.addEventListener("click", () => {
+        count.textContent = "0";
+        listBox.textContent = "";
+      });
+    </script>
+  </body>
+</html>

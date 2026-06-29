@@ -1,0 +1,59 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+#status {
+  font-size: 20px;
+  font-weight: bold;
+  background-color: #fff3cd;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 16px auto;
+  max-width: 360px;
+}
+#addForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+#addForm input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+#addForm button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90d9;
+  color: white;
+  cursor: pointer;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.card {
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+.card .fans {
+  color: #f5a623;
+  font-weight: bold;
+}
+.card button {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>김영업 — 오늘의 대시보드</title>
+    <style>
+      /* 여기에 CSS를 채우세요 */
+      body {
+        background-color: #f4f6f8;
+        font-family: sans-serif;
+      }
+      .block {
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      .card-list {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+      }
+      .card {
+        border: 1px solid #cccccc;
+        padding: 16px;
+        border-radius: 8px;
+      }
+      .important {
+        background-color: #fff3cd;
+        color: #8a4b00;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="block">
+      <h2>명함</h2>
+      <img src="photo.png" alt="김영업 명함 사진" width="120" />
+      <p>김영업 / 영업1팀 대리 / 생활용품 담당</p>
+      <p><a href="#">회사 홈페이지</a> · <a href="#">메일 보내기</a></p>
+    </section>
+
+    <section class="block">
+      <h2>오늘의 일정</h2>
+      <ul>
+        <li>오전 — A상사 방문</li>
+        <li class="important">점심 — 신규 고객 미팅</li>
+        <li>오후 — 견적서 정리</li>
+        <li>오후 — 거래처 전화</li>
+        <li>저녁 — 내일 동선 정리</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2>담당 고객</h2>
+      <div class="card-list">
+        <div class="card">
+          <h3>박과장</h3>
+          <p>한빛유통</p>
+          <p>정기배송 견적 예정</p>
+        </div>
+        <div class="card">
+          <h3>이대리</h3>
+          <p>가온상사</p>
+          <p>포장재 단가 재협의</p>
+        </div>
+        <div class="card">
+          <h3>최부장</h3>
+          <p>도담물산</p>
+          <p>신제품 샘플 반응 좋음</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

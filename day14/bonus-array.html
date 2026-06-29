@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>꽃 종류 목록</title>
+  </head>
+  <body>
+    <h1>심을 수 있는 꽃 목록</h1>
+    <p id="list"></p>
+
+    <script>
+      let flowers = ["장미", "튤립", "해바라기"];
+      flowers.push("백합");
+      let list = document.querySelector("#list");
+
+      let text = "";
+      for (let i = 0; i < flowers.length; i++) {
+        text = text + (i + 1) + ". " + flowers[i] + "  ";
+      }
+      list.textContent = text;
+    </script>
+  </body>
+</html>

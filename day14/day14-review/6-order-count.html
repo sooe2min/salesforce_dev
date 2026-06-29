@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>주문 수 세기</title>
+  </head>
+  <body>
+    <p>받은 주문: <span id="count">0</span>건</p>
+    <button id="order">주문 받기</button>
+
+    <script>
+      let count = 0;
+      const countView = document.querySelector("#count");
+      document.querySelector("#order").addEventListener("click", () => {
+        count++;
+        countView.textContent = count;
+      });
+    </script>
+  </body>
+</html>

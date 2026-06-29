@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>주토피아 캐릭터 도감</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>주토피아 캐릭터 도감</h1>
+
+    <form id="addForm">
+      <input type="text" id="nameInput" placeholder="이름" required />
+      <input type="text" id="speciesInput" placeholder="종 (예: 토끼)" />
+      <input type="text" id="jobInput" placeholder="직업" />
+      <input type="text" id="descInput" placeholder="설명" />
+      <input type="text" id="imageInput" placeholder="사진" />
+      <button type="submit">추가하기</button>
+    </form>
+
+    <div class="filter-box">
+      <select id="speciesFilter">
+        <option value="">전체</option>
+        <option value="토끼">토끼</option>
+        <option value="여우">여우</option>
+        <option value="양">양</option>
+      </select>
+      <select id="jobFilter">
+        <option value="">전체</option>
+        <option value="경찰관">경찰관</option>
+        <option value="경찰서장">경찰서장</option>
+        <option value="경찰 접수원">경찰 접수원</option>
+        <option value="집요정">집요정</option>
+      </select>
+      <input type="text" id="searchInput" placeholder="이름 검색" />
+      <button id="searchBtn">검색</button>
+      <button onclick="sortBy('name')">이름순</button>
+      <button onclick="sortBy('id')">번호순</button>
+      <button onclick="showFavorites()">즐겨찾기만</button>
+    </div>
+    <div id="count"></div>
+
+    <div id="stats"></div>
+
+    <div id="grid"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

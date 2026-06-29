@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>짱구 친구 도감</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>짱구 친구 도감</h1>
+
+    <form id="addForm">
+      <input type="text" id="nameInput" placeholder="이름" required />
+      <input type="text" id="ageInput" placeholder="나이 (예: 5세)" />
+      <input type="text" id="personalityInput" placeholder="성격" />
+      <input type="text" id="descInput" placeholder="설명" />
+      <input
+        type="text"
+        id="imageInput"
+        placeholder="이미지 주소 (인터넷에서 복사)"
+      />
+      <button type="submit">추가하기</button>
+    </form>
+
+    <div>
+      <input type="text" id="searchInput" placeholder="이름 검색 (예: 짱)" />
+      <button id="searchBtn">검색</button>
+    </div>
+    <div class="toolbar">
+      <button onclick="sortBy('name')">이름순</button>
+      <button onclick="sortBy('age')">나이순</button>
+      <button onclick="showFavorites()">즐겨찾기만</button>
+    </div>
+
+    <div class="filter-box">
+      <select id="groupFilter">
+        <option value="">전체</option>
+        <option value="가족">가족</option>
+        <option value="친구">친구</option>
+      </select>
+    </div>
+
+    <div id="grid"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>내 예산으로 정하는 여름 휴가</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>내 예산으로 정하는 여름 휴가</h1>
+
+    <div id="status"></div>
+    <!-- 현황판: 후보 수·평균 예산·찜한 곳 합계 N/200만원 (app.js가 채움) -->
+
+    <div class="filter-box">
+      <input
+        type="number"
+        id="budgetMax"
+        placeholder="예산 한도(만원) 이하만"
+      />
+      <button id="budgetBtn">이 예산 이하만</button>
+    </div>
+
+    <div class="sort-box">
+      <button onclick="sortBy('budget')">예산 낮은 순</button>
+      <button onclick="showFavorites()">가고싶어요만</button>
+    </div>
+
+    <form id="addForm">
+      <input type="text" id="nameInput" placeholder="휴가지 이름" />
+      <input type="text" id="regionInput" placeholder="지역 (예: 국내)" />
+      <input type="text" id="typeInput" placeholder="종류 (예: 바다)" />
+      <input type="number" id="budgetInput" placeholder="예산 (만원)" />
+      <input type="text" id="activityInput" placeholder="즐길거리 메모" />
+      <button type="submit">후보 추가</button>
+    </form>
+
+    <div id="grid"></div>
+    <!-- 후보 카드 (app.js가 채움) -->
+
+    <script src="app.js"></script>
+  </body>
+</html>

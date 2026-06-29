@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>주문 합계판</title>
+  </head>
+  <body>
+    <p>주문 합계: <span id="sum">0</span>원</p>
+    <button id="americano">아메리카노 (+4000)</button>
+    <button id="latte">라떼 (+4500)</button>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      let sum = 0;
+      const sumView = document.querySelector("#sum");
+      document.querySelector("#americano").addEventListener("click", () => {
+        sum += 4000;
+        sumView.textContent = sum;
+      });
+      document.querySelector("#latte").addEventListener("click", () => {
+        sum += 4500;
+        sumView.textContent = sum;
+      });
+    </script>
+  </body>
+</html>

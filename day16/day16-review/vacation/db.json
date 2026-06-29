@@ -1,0 +1,82 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "제주도",
+      "region": "국내",
+      "type": "바다",
+      "budget": "50",
+      "activity": "에메랄드 해변·오름 트레킹·흑돼지",
+      "favorite": true,
+      "image": "https://cdn.jejusori.net/news/photo/202601/443299_476686_486.jpg"
+    },
+    {
+      "id": 2,
+      "name": "강릉",
+      "region": "국내",
+      "type": "바다",
+      "budget": 30,
+      "activity": "경포 해변·안목 카페거리",
+      "favorite": false,
+      "image": ""
+    },
+    {
+      "id": 3,
+      "name": "다낭",
+      "region": "동남아",
+      "type": "바다",
+      "budget": "60",
+      "activity": "미케 해변·바나힐·쌀국수",
+      "favorite": false,
+      "image": ""
+    },
+    {
+      "id": 4,
+      "name": "방콕",
+      "region": "동남아",
+      "type": "도시",
+      "budget": 80,
+      "activity": "왕궁·야시장·마사지",
+      "favorite": false,
+      "image": ""
+    },
+    {
+      "id": 5,
+      "name": "오사카",
+      "region": "일본",
+      "type": "도시",
+      "budget": 90,
+      "activity": "도톤보리·유니버설·타코야키",
+      "favorite": true,
+      "image": ""
+    },
+    {
+      "id": 6,
+      "name": "인터라켄",
+      "region": "유럽",
+      "type": "산",
+      "budget": 300,
+      "activity": "융프라우·패러글라이딩",
+      "favorite": false,
+      "image": ""
+    },
+    {
+      "name": "발리",
+      "region": "동남아",
+      "type": "바다",
+      "budget": 1000,
+      "activity": "a",
+      "favorite": false,
+      "id": 7
+    },
+    {
+      "name": "광안리",
+      "region": "부산",
+      "type": "바다",
+      "budget": 15,
+      "activity": "일광욕",
+      "favorite": false,
+      "id": 8
+    }
+  ]
+}

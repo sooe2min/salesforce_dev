@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+  </head>
+  <body>
+    <script>
+      let point = 0;
+      let pay = 12000;
+
+      function savePoint() {
+        point = (pay * 5) / 100;
+        console.log(`적립 포인트: ${point}`);
+
+        if (pay >= 10000) {
+          console.log(`보너스 적립 대상입니다!`);
+        }
+      }
+
+      savePoint();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>아이돌 도전기</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>수민의 아이돌 도전기</h1>
+    <!-- "유라" 자리에 본인 이름 -->
+
+    <div id="status"></div>
+    <!-- 현황판: 누적 팬·등급 (app.js가 채움) -->
+
+    <form id="addForm">
+      <input type="text" id="typeInput" placeholder="종류 (예: 앨범 발매)" />
+      <input type="text" id="titleInput" placeholder="활동 제목" />
+      <input type="number" id="fansInput" placeholder="얻은 팬 수" />
+      <button type="submit">도전!</button>
+    </form>
+
+    <div id="grid"></div>
+    <!-- 활동 타임라인 (app.js가 채움) -->
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+body {
+  font-family: sans-serif; /* 글꼴을 깔끔한 고딕 계열로 */
+  background-color: #f4f9f4; /* 배경색을 아주 연한 초록으로 */
+}
+
+h1 {
+  color: #2e7d32; /* 회사 이름 글자색을 진한 초록으로 */
+}
+
+h2 {
+  color: #2e7d32; /* 회사 이름 글자색을 진한 초록으로 */
+}
+
+.box {
+  padding: 16px; /* 상자 안쪽 여백 (테두리와 내용 사이) */
+  margin: 12px; /* 상자 바깥쪽 여백 (옆 상자와의 거리) */
+}
+
+#contact {
+  background-color: #eaf4ea; /* 문의 구역만 배경을 살짝 다른 초록으로 */
+}
+
+.card {
+  border: 1px solid #cccccc; /* 1픽셀 두께의 회색 실선 테두리 */
+  border-radius: 8px; /* 모서리를 8픽셀만큼 둥글게 */
+  padding: 12px; /* 카드 안쪽, 내용과 테두리 사이 여백 */
+  margin: 8px; /* 카드 바깥, 카드끼리의 간격 */
+}

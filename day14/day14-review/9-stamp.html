@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>포인트 적립</title>
+  </head>
+  <body>
+    <p>적립 포인트: <span id="point">0</span>점</p>
+    <button id="stamp">적립하기</button>
+    <p id="vip"></p>
+
+    <script>
+      // 여기에 자바스크립트를 채우세요
+      let point = 0;
+      const pointView = document.querySelector("#point");
+      const vipView = document.querySelector("#vip");
+      document.querySelector("#stamp").addEventListener("click", () => {
+        point += 100;
+        pointView.textContent = point;
+        if (point > 500) {
+          vipView.textContent = "단골 등극!";
+        } else {
+          vipView.textContent = "";
+        }
+      });
+    </script>
+  </body>
+</html>

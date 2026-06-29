@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>꽃 정보 한 덩어리로</title>
+  </head>
+  <body>
+    <h1>꽃 한 송이 정보</h1>
+    <p id="info"></p>
+    <p id="info2"></p>
+
+    <script>
+      const info = document.querySelector("#info");
+
+      let flower = { name: "장미", icon: "✿", point: 5 };
+
+      flower.point = 3;
+      flower.color = "빨강";
+
+      info.textContent =
+        flower.name +
+        " / " +
+        flower.icon +
+        " / " +
+        flower.point +
+        "점 / " +
+        flower.color;
+
+      const info2 = document.querySelector("#info2");
+      let tulip = { name: "튤립", icon: "🌷", point: 3 };
+      info2.textContent = `${tulip.name} / ${tulip.icon} / ${tulip.point}점`;
+    </script>
+  </body>
+</html>
